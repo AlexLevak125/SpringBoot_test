@@ -21,11 +21,10 @@ public class Student {
     @Column(name = "last_name", nullable = false, length = 100)
     private String lastName;
 
-    @Column(nullable = false, unique = true, length = 255)
+    @Column(nullable = false, length = 255)
     private String email;
 
-    public Student() {
-    }
+    public Student() {}
 
     public Student(String firstName, String lastName, String email) {
         this.firstName = firstName;
